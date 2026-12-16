@@ -2,6 +2,15 @@
 
 一个中文 Codex Skill。家长可以发作业，自学者也可以从一个目标开始。科目、时间、教学方式和输出由使用者选择，随时能改。
 
+## 从一个真实的教学问题开始
+
+| 中文 | English |
+| --- | --- |
+| [孩子说“我会了”，明天换个问法还会吗？](PARENTS.md) | [Will it still make sense tomorrow?](PARENTS-EN.md) |
+| [一道错题，三种课堂活动](TEACHERS.md) | [One fraction mistake, three classroom activities](TEACHERS-EN.md) |
+
+**Quick start in English** · [Download the skill](https://github.com/13553128227/my-home-tutor-skill/raw/refs/heads/main/my-home-tutor.zip), extract the my-home-tutor folder into ~/.codex/skills/ and reopen Codex. Try “$my-home-tutor Please respond in English. Help me choose a goal and give me one question at a time.”
+
 ## 安装
 
 [点击下载家庭教师安装包](https://github.com/13553128227/my-home-tutor-skill/raw/refs/heads/main/my-home-tutor.zip)。解压后，将含 SKILL.md 的 my-home-tutor 整个文件夹复制到用户主目录的 .codex/skills/ 下。已有同名技能时先检查版本。重新打开 Codex，在新对话输入：
@@ -25,3 +34,4 @@
 ## 长期使用
 
 经你同意后，家庭教师会在指定的私人位置维护一份简短学习摘要。换对话时保留原聊天，在同一项目接续，沿用已经安排的练习。没有共享文件时，请粘贴上次的交接摘要。新对话不会自动获得旧对话中的图片。
+
