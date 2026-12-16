@@ -1,12 +1,12 @@
-# 自主学习教练 · adaptive-tutor
+# 家庭教师 · My Home Tutor
 
 一个中文 Codex Skill。家长可以发作业，自学者也可以从一个目标开始。科目、时间、教学方式和输出由使用者选择，随时能改。
 
 ## 安装
 
-下载并解压仓库，将 skills 下的 adaptive-tutor 整个文件夹复制到用户主目录的 .codex/skills/ 下。若拿到独立安装包，解压后直接复制含 SKILL.md 的 adaptive-tutor 文件夹。已有同名技能时先检查版本。重新打开 Codex，在新对话输入：
+[点击下载家庭教师安装包](https://github.com/13553128227/my-home-tutor-skill/raw/refs/heads/main/my-home-tutor.zip)。解压后，将含 SKILL.md 的 my-home-tutor 整个文件夹复制到用户主目录的 .codex/skills/ 下。已有同名技能时先检查版本。重新打开 Codex，在新对话输入：
 
-> $adaptive-tutor 我想开始学习，请带我选目标。
+> $my-home-tutor 我想开始学习，请带我选目标。
 
 也可以直接说：
 
@@ -20,3 +20,4 @@
 第一次只需说知道的部分。不确定目标可以先试一道题。结束时可要求生成交接摘要，下次粘贴，或指定私人目录保存并在新对话说明位置。多人共用时分开建档。建议发照片前遮住个人信息。
 
 技能是辅导指令，需要在支持技能的环境中运行。图片识别、文件生成和保存取决于所在环境。安装本身不会开启后台提醒。
+
