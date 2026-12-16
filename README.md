@@ -9,11 +9,11 @@
 | [孩子说“我会了”，明天换个问法还会吗？](PARENTS.md) | [Will it still make sense tomorrow?](PARENTS-EN.md) |
 | [一道错题，三种课堂活动](TEACHERS.md) | [One fraction mistake, three classroom activities](TEACHERS-EN.md) |
 
-**Quick start in English** · [Download the skill](https://github.com/13553128227/my-home-tutor-skill/raw/refs/heads/main/my-home-tutor.zip), extract the my-home-tutor folder into ~/.codex/skills/ and reopen Codex. Try “$my-home-tutor Please respond in English. Help me choose a goal and give me one question at a time.”
+**Quick start in English** · [Download the skill](https://github.com/emtianshi111/my-home-tutor-skill/raw/refs/heads/main/my-home-tutor.zip), extract the my-home-tutor folder into ~/.codex/skills/ and reopen Codex. Try “$my-home-tutor Please respond in English. Help me choose a goal and give me one question at a time.”
 
 ## 安装
 
-[点击下载家庭教师安装包](https://github.com/13553128227/my-home-tutor-skill/raw/refs/heads/main/my-home-tutor.zip)。解压后，将含 SKILL.md 的 my-home-tutor 整个文件夹复制到用户主目录的 .codex/skills/ 下。已有同名技能时先检查版本。重新打开 Codex，在新对话输入：
+[点击下载家庭教师安装包](https://github.com/emtianshi111/my-home-tutor-skill/raw/refs/heads/main/my-home-tutor.zip)。解压后，将含 SKILL.md 的 my-home-tutor 整个文件夹复制到用户主目录的 .codex/skills/ 下。已有同名技能时先检查版本。重新打开 Codex，在新对话输入：
 
 > $my-home-tutor 我想开始学习，请带我选目标。
 
